@@ -1,0 +1,419 @@
+{
+  "contato": {
+    "owner": "Arthur",
+    "whatsappDisplay": "(61) 99923-8416",
+    "whatsappNumber": "5561999238416",
+    "tiktokHandle": "@kaliyugasa",
+    "tiktokUrl": "https://www.tiktok.com/@kaliyugasa",
+    "payment": "Pix",
+    "defaultMessage": "Olá! Conheci o Kali Yuga pelo site e gostaria de saber mais sobre os serviços."
+  },
+  "menu": [
+    {
+      "id": "inicio",
+      "label": "Início"
+    },
+    {
+      "id": "sobre",
+      "label": "Sobre mim"
+    },
+    {
+      "id": "magias",
+      "label": "Magias e rituais"
+    },
+    {
+      "id": "tarot",
+      "label": "Tarot"
+    },
+    {
+      "id": "vip",
+      "label": "Planos VIP"
+    },
+    {
+      "id": "garantias",
+      "label": "Garantias"
+    },
+    {
+      "id": "recompensas",
+      "label": "Recompensas"
+    },
+    {
+      "id": "formacao",
+      "label": "Formação"
+    },
+    {
+      "id": "depoimentos",
+      "label": "Depoimentos"
+    },
+    {
+      "id": "contato",
+      "label": "Contato"
+    }
+  ],
+  "magiasTradicionais": [
+    {
+      "name": "Amarração amorosa",
+      "price": "R$ 90,00"
+    },
+    {
+      "name": "Obsessão amorosa",
+      "price": "R$ 105,00"
+    },
+    {
+      "name": "Adoçamento",
+      "price": "R$ 50,00"
+    },
+    {
+      "name": "Glamour",
+      "price": "R$ 40,00"
+    },
+    {
+      "name": "Atrair dinheiro",
+      "price": "R$ 70,00"
+    },
+    {
+      "name": "Reconciliação",
+      "price": "R$ 60,00"
+    },
+    {
+      "name": "Afastamento",
+      "price": "R$ 70,00"
+    },
+    {
+      "name": "Brochamento",
+      "price": "R$ 55,00"
+    },
+    {
+      "name": "Cobrar karma",
+      "price": "R$ 55,00"
+    },
+    {
+      "name": "Corte de laços",
+      "price": "R$ 70,00"
+    },
+    {
+      "name": "Quebra de demanda",
+      "price": "R$ 130,00"
+    },
+    {
+      "name": "Atrair cliente",
+      "price": "R$ 70,00"
+    },
+    {
+      "name": "Vira pensamento",
+      "price": "R$ 100,00"
+    },
+    {
+      "name": "Personalizado",
+      "price": "R$ 60,00 a R$ 350,00"
+    }
+  ],
+  "magiasComLucifer": [
+    {
+      "name": "Amarração amorosa",
+      "price": "R$ 195,00"
+    },
+    {
+      "name": "Obsessão amorosa",
+      "price": "R$ 215,00"
+    },
+    {
+      "name": "Adoçamento",
+      "price": "R$ 105,00"
+    },
+    {
+      "name": "Glamour",
+      "price": "R$ 195,00"
+    },
+    {
+      "name": "Atrair dinheiro",
+      "price": "R$ 255,00"
+    },
+    {
+      "name": "Afastamento",
+      "price": "R$ 185,00"
+    },
+    {
+      "name": "Brochamento",
+      "price": "R$ 210,00"
+    },
+    {
+      "name": "Cobrar karma",
+      "price": "R$ 180,00"
+    },
+    {
+      "name": "Corte de laços",
+      "price": "R$ 135,00"
+    },
+    {
+      "name": "Quebra de demanda",
+      "price": "R$ 350,00"
+    },
+    {
+      "name": "Atrair cliente",
+      "price": "R$ 255,00"
+    },
+    {
+      "name": "Vira pensamento",
+      "price": "R$ 210,00"
+    },
+    {
+      "name": "Personalizado",
+      "price": "R$ 120,00 a R$ 3.000,00"
+    }
+  ],
+  "tiragensCategorias": [
+    {
+      "id": "detalhada",
+      "name": "Tiragem detalhada",
+      "description": "Leitura mais aprofundada, com uma visão completa da situação apresentada, interpretação das cartas e conselho do oráculo.",
+      "prices": [
+        {
+          "name": "1 pergunta detalhada",
+          "price": "R$ 10,00"
+        },
+        {
+          "name": "3 perguntas detalhadas",
+          "price": "R$ 27,00"
+        }
+      ]
+    },
+    {
+      "id": "objetiva",
+      "name": "Tiragem objetiva",
+      "description": "Uma leitura mais curta, direta e específica, ideal para quem deseja uma resposta sem grandes aprofundamentos.",
+      "prices": [
+        {
+          "name": "1 pergunta objetiva",
+          "price": "R$ 8,00"
+        },
+        {
+          "name": "3 perguntas objetivas",
+          "price": "R$ 21,00"
+        }
+      ]
+    },
+    {
+      "id": "sim-ou-nao",
+      "name": "Tiragem de sim ou não",
+      "description": "Modalidade voltada a responder diretamente à pergunta apresentada com sim ou não.",
+      "prices": [
+        {
+          "name": "1 pergunta de sim ou não",
+          "price": "R$ 5,00"
+        },
+        {
+          "name": "3 perguntas de sim ou não",
+          "price": "R$ 12,00"
+        }
+      ]
+    }
+  ],
+  "tiragensTabela": [
+    {
+      "name": "1 pergunta de sim ou não",
+      "price": "R$ 5,00"
+    },
+    {
+      "name": "3 perguntas de sim ou não",
+      "price": "R$ 12,00"
+    },
+    {
+      "name": "1 pergunta objetiva",
+      "price": "R$ 8,00"
+    },
+    {
+      "name": "3 perguntas objetivas",
+      "price": "R$ 21,00"
+    },
+    {
+      "name": "1 pergunta detalhada",
+      "price": "R$ 10,00"
+    },
+    {
+      "name": "3 perguntas detalhadas",
+      "price": "R$ 27,00"
+    },
+    {
+      "name": "Tiragem com Lúcifer",
+      "price": "+ R$ 10,00 por pergunta"
+    },
+    {
+      "name": "Resolver situação completa",
+      "price": "R$ 25,00 a R$ 150,00"
+    }
+  ],
+  "tiragensAdicionais": [
+    {
+      "name": "Tiragem com Lúcifer",
+      "price": "+ R$ 10,00 por pergunta",
+      "note": "Adicional aplicado a cada pergunta da modalidade escolhida."
+    },
+    {
+      "name": "Resolver situação completa",
+      "price": "R$ 25,00 a R$ 150,00",
+      "note": "Valor definido conforme a situação apresentada."
+    }
+  ],
+  "planosVip": [
+    {
+      "id": "pequeno",
+      "name": "VIP Pequeno",
+      "tagline": "O primeiro passo no círculo",
+      "benefits": [
+        "10 tiragens de sim ou não por mês",
+        "4 tiragens detalhadas por mês",
+        "15% de desconto em tiragens extras e rituais"
+      ],
+      "pricing": [
+        {
+          "period": "Mensal",
+          "price": "R$ 49,00"
+        },
+        {
+          "period": "Anual",
+          "price": "R$ 490,00"
+        }
+      ]
+    },
+    {
+      "id": "maximo",
+      "name": "VIP Máximo",
+      "tagline": "O plano com mais benefícios",
+      "featured": true,
+      "benefits": [
+        "60 tiragens de sim ou não por mês",
+        "20 tiragens detalhadas por mês",
+        "35% de desconto em rituais",
+        "1 ritual mensal de proteção e sucesso"
+      ],
+      "pricing": [
+        {
+          "period": "Mensal",
+          "price": "R$ 249,00"
+        },
+        {
+          "period": "Anual",
+          "price": "R$ 2.490,00"
+        }
+      ]
+    },
+    {
+      "id": "grande",
+      "name": "VIP Grande",
+      "tagline": "Acompanhamento frequente",
+      "benefits": [
+        "30 tiragens de sim ou não por mês",
+        "10 tiragens detalhadas por mês",
+        "25% de desconto em tiragens extras e rituais",
+        "1 ritual de proteção por trimestre"
+      ],
+      "pricing": [
+        {
+          "period": "Mensal",
+          "price": "R$ 119,00"
+        },
+        {
+          "period": "Anual",
+          "price": "R$ 1.190,00"
+        }
+      ]
+    }
+  ],
+  "garantias": [
+    {
+      "id": "execucao",
+      "title": "Garantia de execução",
+      "summary": "Se a magia não surtir o efeito esperado em até 7 meses, o ritual será refeito gratuitamente.",
+      "conditions": [
+        {
+          "label": "Prazo",
+          "value": "Até 7 meses"
+        },
+        {
+          "label": "O que cobre",
+          "value": "Refazimento gratuito do ritual"
+        },
+        {
+          "label": "Quando se aplica",
+          "value": "Quando a magia não surtir o efeito esperado dentro do prazo"
+        }
+      ]
+    },
+    {
+      "id": "acompanhamento",
+      "title": "Acompanhamento",
+      "summary": "Durante os 7 meses ou até que o ritual apresente o efeito esperado, o cliente terá direito a 2 tiragens mensais para acompanhar o status do ritual.",
+      "conditions": [
+        {
+          "label": "Duração",
+          "value": "Durante os 7 meses ou até o ritual apresentar o efeito esperado"
+        },
+        {
+          "label": "O que inclui",
+          "value": "2 tiragens por mês"
+        },
+        {
+          "label": "Finalidade",
+          "value": "Acompanhar o status do ritual"
+        }
+      ]
+    }
+  ],
+  "recompensas": [
+    {
+      "threshold": "R$ 25",
+      "reward": "10% de desconto na próxima contratação, limitado a R$ 10"
+    },
+    {
+      "threshold": "R$ 100",
+      "reward": "2 tiragens objetivas gratuitas + R$ 5 em crédito"
+    },
+    {
+      "threshold": "R$ 250",
+      "reward": "1 mês de VIP Pequeno + R$ 10 em crédito"
+    },
+    {
+      "threshold": "R$ 750",
+      "reward": "1 mês de VIP Grande + R$ 20 em crédito"
+    }
+  ],
+  "primeiraCompra": {
+    "discount": "15%",
+    "limit": "R$ 20"
+  },
+  "avisoPlanos": "Os valores apresentados valem para novas contratações. Clientes com planos vigentes mantêm os preços e condições contratados enquanto o plano estiver ativo.",
+  "formacao": {
+    "title": "Método ritualístico",
+    "subtitle": "Entre em contato com Lúcifer",
+    "description": "Aprenda o método ritualístico completo e receba orientações detalhadas para estabelecer sua própria conexão.",
+    "benefits": [
+      "Método ritualístico passo a passo",
+      "Orientações detalhadas",
+      "Suporte especializado",
+      "Acesso imediato",
+      "Acesso vitalício",
+      "Compra segura"
+    ],
+    "associations": [
+      "Conhecimento",
+      "Iluminação",
+      "Autonomia",
+      "Autoconhecimento",
+      "Desenvolvimento espiritual"
+    ],
+    "price": "R$ 297,90"
+  },
+  "depoimentos": [],
+  "fotoPerfil": "/img/arthur.jpg",
+  "estatisticas": [
+    {
+      "value": "+45",
+      "label": "Trabalhos realizados"
+    },
+    {
+      "value": "+202",
+      "label": "Tiragens feitas"
+    }
+  ]
+}
